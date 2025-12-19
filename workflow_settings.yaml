@@ -1,0 +1,5 @@
+defaultProject: <project-id>
+defaultDataset: <dataset-name>
+defaultLocation: US
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.0
